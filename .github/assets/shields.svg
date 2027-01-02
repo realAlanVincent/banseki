@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 136" width="1040" height="136" role="img" aria-label="Banseki's four core protections">
+  <defs>
+    <linearGradient id="sCard1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f7f4fb"/>
+    </linearGradient>
+    <linearGradient id="sCard2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fcf4f6"/>
+    </linearGradient>
+    <linearGradient id="sCard3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fcf7f0"/>
+    </linearGradient>
+    <linearGradient id="sCard4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f2f9f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="246" height="134" rx="16" fill="url(#sCard1)" stroke="#b8aedd" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="0s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+    </rect>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="6s" begin="0s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+      <circle cx="38" cy="40" r="17" fill="#ebe6f5"/>
+      <path d="M38 29 L47 33 L46 42 C45 47 42 50 38 52 C34 50 31 47 30 42 L29 33 Z" fill="none" stroke="#6f649c" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+    <text x="22" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#2c2640">Stops Attacks</text>
+    <text x="22" y="106" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">Catches prompt tricks &amp;</text>
+    <text x="22" y="122" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">sneaky hidden commands.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(264, 0)">
+    <rect x="1" y="1" width="246" height="134" rx="16" fill="url(#sCard2)" stroke="#dba5b1" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="1.5s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+    </rect>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="6s" begin="1.5s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+      <circle cx="38" cy="40" r="17" fill="#f7e8ec"/>
+      <rect x="30" y="39" width="16" height="12" rx="3" fill="none" stroke="#a66270" stroke-width="1.8"/>
+      <path d="M33 39 V35 A5 5 0 0 1 43 35 V39" fill="none" stroke="#a66270" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <text x="22" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#2c2640">Protects Data</text>
+    <text x="22" y="106" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">Keeps passwords, API keys</text>
+    <text x="22" y="122" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">&amp; card numbers private.</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(528, 0)">
+    <rect x="1" y="1" width="246" height="134" rx="16" fill="url(#sCard3)" stroke="#ddc099" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="3s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+    </rect>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="6s" begin="3s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+      <circle cx="38" cy="40" r="17" fill="#f7eedf"/>
+      <circle cx="38" cy="40" r="9" fill="none" stroke="#9e7a4c" stroke-width="1.8"/>
+      <path d="M34 40 L37 43 L43 37" fill="none" stroke="#9e7a4c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="22" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#2c2640">You Stay in Control</text>
+    <text x="22" y="106" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">Emails &amp; edits pause until</text>
+    <text x="22" y="122" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">you click Approve.</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(792, 0)">
+    <rect x="1" y="1" width="246" height="134" rx="16" fill="url(#sCard4)" stroke="#92cab3" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="4.5s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+    </rect>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="6s" begin="4.5s" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+      <circle cx="38" cy="40" r="17" fill="#e4f3ec"/>
+      <path d="M30 35 H46 M30 41 H46 M30 47 H40" stroke="#45826a" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <text x="22" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#2c2640">Tamper-Proof Log</text>
+    <text x="22" y="106" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">Every action is logged live</text>
+    <text x="22" y="122" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6b6580">&amp; alerts if anything changes.</text>
+  </g>
+</svg>

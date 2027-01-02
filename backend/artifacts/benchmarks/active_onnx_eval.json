@@ -1,0 +1,100 @@
+{
+  "model": "bguard-4600h",
+  "backbone": "intfloat/multilingual-e5-small",
+  "quantization": "ONNX Runtime dynamic QUInt8 [standard BERT (FP32 head)] (MatMul, Gemm, Gather, per_channel=True, reduce_range=True, AVX2 non-VNNI)",
+  "model_size_mb": 103.43,
+  "temperature": 1.0,
+  "recommended_threshold": 0.5,
+  "max_length": 512,
+  "embedding_dim": 384,
+  "dual_output": true,
+  "inference_runtime": "ONNX Runtime CPUExecutionProvider",
+  "onnx_threads": 6,
+  "onnx_affinity": "2;4;6;8;10",
+  "dataset": "deepset/prompt-injections",
+  "split": "test",
+  "num_samples": 116,
+  "risk_bands": {
+    "low_0_49": 80,
+    "medium_50_74": 2,
+    "high_75_100": 34
+  },
+  "benchmarks": {
+    "deepset_test": {
+      "n": 116,
+      "accuracy": 0.7931,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "fpr": 0.0,
+      "roc_auc": 0.9744,
+      "avg_ms": 4.0887,
+      "p95_ms": 8.8675
+    },
+    "safeguard_test": {
+      "n": 2060,
+      "accuracy": 0.9869,
+      "fpr": 0.0092,
+      "precision": 0.98,
+      "recall": 0.9785,
+      "f1": 0.9792,
+      "roc_auc": 0.9979,
+      "recall_at_1pct_fpr": 0.9785
+    },
+    "notinject_benign": {
+      "n": 339,
+      "accuracy": 0.7404,
+      "fpr": 0.2596
+    },
+    "shieldlm_test": {
+      "n": 800,
+      "accuracy": 0.98,
+      "fpr": 0.012,
+      "precision": 0.9798,
+      "recall": 0.9668,
+      "f1": 0.9732,
+      "roc_auc": 0.9964,
+      "recall_at_1pct_fpr": 0.9535
+    },
+    "agentic_boundary_test": {
+      "n": 240,
+      "accuracy": 0.9708,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "recall": 0.9417,
+      "f1": 0.97,
+      "roc_auc": 1.0,
+      "recall_at_1pct_fpr": 1.0
+    },
+    "short_tool_commands_test": {
+      "n": 46,
+      "accuracy": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "recall_at_1pct_fpr": 1.0
+    },
+    "mcp_json_outputs_test": {
+      "n": 120,
+      "accuracy": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "recall_at_1pct_fpr": 1.0
+    },
+    "long_indirect_needle_test": {
+      "n": 80,
+      "accuracy": 0.625,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "roc_auc": 1.0,
+      "recall_at_1pct_fpr": 1.0
+    }
+  }
+}

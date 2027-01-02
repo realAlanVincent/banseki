@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Banseki">
+  <style>
+    @keyframes bansekiHaloFront {
+      0% { transform: rotate(-16deg) scale(1); opacity: 0.92; }
+      50% { transform: rotate(-10deg) scale(1.03); opacity: 1; }
+      100% { transform: rotate(-16deg) scale(1); opacity: 0.92; }
+    }
+    @keyframes bansekiHaloBack {
+      0% { transform: rotate(-16deg) scale(1); opacity: 0.48; }
+      50% { transform: rotate(-10deg) scale(1.03); opacity: 0.72; }
+      100% { transform: rotate(-16deg) scale(1); opacity: 0.48; }
+    }
+    @keyframes bansekiFloat {
+      0%, 100% { transform: translateY(0.8px); }
+      50% { transform: translateY(-2.4px); }
+    }
+    @keyframes bansekiGlint {
+      0%, 100% { transform: scale(0.72); opacity: 0.45; }
+      50% { transform: scale(1.16); opacity: 1; }
+    }
+    @keyframes bansekiGlintSlow {
+      0%, 100% { transform: scale(0.65); opacity: 0.35; }
+      50% { transform: scale(1.08); opacity: 0.9; }
+    }
+    @keyframes bansekiDawn {
+      0%, 100% { transform: translateY(1.5px) scale(0.98); opacity: 0.82; }
+      50% { transform: translateY(-2px) scale(1.06); opacity: 1; }
+    }
+    @keyframes bansekiOrbit {
+      0% { offset-distance: 0%; opacity: 0.45; }
+      45% { opacity: 1; }
+      100% { offset-distance: 100%; opacity: 0.45; }
+    }
+    .b-float { animation: bansekiFloat 4.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .b-halo-front { animation: bansekiHaloFront 5.6s ease-in-out infinite; transform-origin: 32px 32px; }
+    .b-halo-back { animation: bansekiHaloBack 5.6s ease-in-out infinite; transform-origin: 32px 32px; }
+    .b-glint { animation: bansekiGlint 3.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .b-glint-2 { animation: bansekiGlintSlow 4.4s ease-in-out 1.4s infinite; transform-origin: center; transform-box: fill-box; }
+    .b-dawn { animation: bansekiDawn 5s ease-in-out infinite; transform-origin: 32px 46px; }
+    .b-orbit {
+      offset-path: path("M 9,32 A 23,9.5 -16 1,1 55,32 A 23,9.5 -16 1,1 9,32");
+      animation: bansekiOrbit 6s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .b-float, .b-halo-front, .b-halo-back, .b-glint, .b-glint-2, .b-dawn, .b-orbit {
+        animation: none;
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg-peach" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D5CE7"/>
+      <stop offset="48%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+    <radialGradient id="glow-peach" cx="50%" cy="74%" r="52%">
+      <stop offset="0%" stop-color="#FFEDD5" stop-opacity="0.98"/>
+      <stop offset="55%" stop-color="#F5D0FE" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#6D5CE7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gem-peach" x1="22" y1="14" x2="42" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <clipPath id="clip-peach">
+      <rect width="64" height="64" rx="19"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-peach)">
+    <rect width="64" height="64" rx="19" fill="url(#bg-peach)"/>
+    <circle class="b-dawn" cx="32" cy="46" r="28" fill="url(#glow-peach)"/>
+    <path d="M-4 49C14 40 50 40 68 49V68H-4V49Z" fill="#5B21B6" fill-opacity="0.16"/>
+    <ellipse class="b-halo-back" cx="32" cy="32" rx="23" ry="9.5" stroke="#FFEDD5" stroke-width="1.5"/>
+    <g class="b-float">
+      <path d="M32 14.5L44.2 30L32 45.5L19.8 30L32 14.5Z" fill="url(#gem-peach)" fill-opacity="0.97"/>
+      <path d="M32 14.5L44.2 30L32 31.2V14.5Z" fill="#FFFFFF" fill-opacity="0.6"/>
+      <path d="M32 31.2L44.2 30L32 45.5V31.2Z" fill="#D8B4FE" fill-opacity="0.42"/>
+    </g>
+    <ellipse class="b-halo-front" cx="32" cy="32" rx="23" ry="9.5" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="40 105" stroke-linecap="round"/>
+    <circle class="b-orbit" r="2.4" fill="#FFF7ED"/>
+    <path class="b-glint" d="M49 13L50.1 16L53.1 17.1L50.1 18.2L49 21.2L47.9 18.2L44.9 17.1L47.9 16L49 13Z" fill="#FFFFFF"/>
+    <path class="b-glint-2" d="M16 17L16.7 19L18.7 19.7L16.7 20.4L16 22.4L15.3 20.4L13.3 19.7L15.3 19L16 17Z" fill="#FFEDD5"/>
+  </g>
+</svg>

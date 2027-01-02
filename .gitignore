@@ -1,0 +1,143 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# Banseki .gitignore
+# Keeps secrets, local databases, huge model weights, caches, and build noise
+# out of version control while preserving templates, benchmarks, and assets.
+# ═══════════════════════════════════════════════════════════════════════════
+
+# ── Secrets & Environment Files ─────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!backend/.env.example
+*.env.local
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials*.json
+
+# ── Databases & Local Storage ───────────────────────────────────────────────
+# PostgreSQL is required; ignore any leftover local DB files, WALs, or dumps.
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+pgdata/
+
+# ── Local AI / ML Weights & Caches (large binary artifacts) ─────────────────
+models/
+backend/models/
+*.onnx
+*.onnx.data
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.npz
+*.npy
+*.joblib
+*.pkl
+.cache/
+**/.cache/
+huggingface/
+
+# ── Python ──────────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.python-version
+uv.lock.tmp
+
+# ── Testing & Quality Caches ────────────────────────────────────────────────
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+junit*.xml
+
+# ── Frontend (Node / Vite / TypeScript / oxlint) ────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# ── Repomix Bundles, Scratch & Temporary Files ──────────────────────────────
+repomix-*.xml
+repomix-*.md
+repomix-*.txt
+scratch/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.rej
+*.log
+logs/
+
+# ── Notebooks Checkpoints ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ── Study / Personal Notes ──────────────────────────────────────────────────
+study/
+
+# ── IDEs & Editors ──────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ── Operating Systems ───────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Linux
+.directory
+.Trash-*

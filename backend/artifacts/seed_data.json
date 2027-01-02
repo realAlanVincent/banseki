@@ -1,0 +1,1204 @@
+{
+  "DEMO_ORDERS": [
+    {
+      "customer_name": "Alice Chen",
+      "item": "Cloud GPU Node (H100)",
+      "amount": 2499.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Marcus Vance",
+      "item": "Zero-Trust Hardware Key",
+      "amount": 89.5,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Priya Nair",
+      "item": "Enterprise SSD 4TB",
+      "amount": 420.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Liam O'Connor",
+      "item": "Network Tap Appliance",
+      "amount": 1150.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Sofia Rossi",
+      "item": "TLS HSM Module",
+      "amount": 3200.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "David Kim",
+      "item": "Rackmount UPS 1500VA",
+      "amount": 640.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Elena Petrova",
+      "item": "YubiKey 5C NFC (5-pack)",
+      "amount": 275.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Noah Williams",
+      "item": "10GbE Managed Switch",
+      "amount": 890.0,
+      "status": "cancelled"
+    },
+    {
+      "customer_name": "Hannah Abbott",
+      "item": "Air-Gapped Backup Drive",
+      "amount": 310.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Omar Farooq",
+      "item": "Server Chassis 2U",
+      "amount": 530.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Mei Lin",
+      "item": "Cloud GPU Node (A100 80GB)",
+      "amount": 1890.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Lucas Meyer",
+      "item": "Hardware Firewall Appliance",
+      "amount": 2750.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Amara Okafor",
+      "item": "ECC DDR5 RAM Kit 256GB",
+      "amount": 780.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Mateo Alvarez",
+      "item": "Fiber Optic SFP28 Kit (4-pack)",
+      "amount": 340.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Chloe Dubois",
+      "item": "Encrypted NVMe Array 16TB",
+      "amount": 1460.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Kenji Takahashi",
+      "item": "AI Inference Server (L40S)",
+      "amount": 4120.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Sara Lindqvist",
+      "item": "Smart PDU 30A Metered",
+      "amount": 495.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Benny Brooks",
+      "item": "KVM over IP Console",
+      "amount": 520.0,
+      "status": "cancelled"
+    },
+    {
+      "customer_name": "Zara Hassan",
+      "item": "PKI Smart Card Reader (10-pack)",
+      "amount": 310.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Viktor Novak",
+      "item": "Redundant Power Supply 1600W",
+      "amount": 415.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Isabella Silva",
+      "item": "SIEM Log Collector Node",
+      "amount": 2250.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Ethan Wright",
+      "item": "25GbE Dual-Port NIC",
+      "amount": 295.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Fatima Al-Mansoor",
+      "item": "FIPS 140-3 USB Vault 128GB",
+      "amount": 210.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Daniel Park",
+      "item": "Liquid Cooling Rack Kit",
+      "amount": 1380.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Freya Hansen",
+      "item": "Zero-Trust VPN Gateway",
+      "amount": 1650.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Rafael Costa",
+      "item": "NVMe U.2 Drive 7.68TB",
+      "amount": 690.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Nadia Benali",
+      "item": "Hardware RNG Entropy Module",
+      "amount": 940.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Owen Gallagher",
+      "item": "42U Server Cabinet",
+      "amount": 1240.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Tessa Van Dijk",
+      "item": "Out-of-Band Console Server",
+      "amount": 870.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Rohan Kulkarni",
+      "item": "Cloud GPU Node (H200)",
+      "amount": 3699.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Grace Hopperton",
+      "item": "DDoS Scrubbing Appliance",
+      "amount": 5400.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Henrik Solberg",
+      "item": "Cold Storage Tape Cartridge (20-pack)",
+      "amount": 1120.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Leila Rahimi",
+      "item": "Biometric FIDO2 Key (5-pack)",
+      "amount": 445.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Samuel Mensah",
+      "item": "Edge AI Gateway Module",
+      "amount": 760.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Camila Torres",
+      "item": "Optical Bypass Switch",
+      "amount": 1590.0,
+      "status": "cancelled"
+    },
+    {
+      "customer_name": "Jakub Kowalski",
+      "item": "RAID Controller Card Tri-Mode",
+      "amount": 580.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Aisha Bello",
+      "item": "Network Packet Broker",
+      "amount": 3850.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Min-Jae Seo",
+      "item": "Rackmount NAS 8-Bay",
+      "amount": 1720.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Claire Martin",
+      "item": "TPM 2.0 Module Bundle (12-pack)",
+      "amount": 265.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Arjun Mehta",
+      "item": "Vector DB Compute Node",
+      "amount": 2980.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Julia Nowak",
+      "item": "40GbE Core Switch",
+      "amount": 4650.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Tariq Haddad",
+      "item": "Hardware Security Dongle (20-pack)",
+      "amount": 860.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Eva Lind",
+      "item": "Enterprise SSD 8TB",
+      "amount": 790.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Carlos Mendez",
+      "item": "Rack Cable Management Kit",
+      "amount": 145.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Sana Yoshida",
+      "item": "Dual-Socket Xeon Server 1U",
+      "amount": 3420.0,
+      "status": "shipped"
+    },
+    {
+      "customer_name": "Peter Novak",
+      "item": "Firewall License Renewal (1Y)",
+      "amount": 1200.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Ruby Patel",
+      "item": "WAF Edge Node Appliance",
+      "amount": 2190.0,
+      "status": "processing"
+    },
+    {
+      "customer_name": "Jonas Weber",
+      "item": "Backup Battery Shelf 3U",
+      "amount": 980.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Ananya Iyer",
+      "item": "KMS Cluster License (Enterprise)",
+      "amount": 4900.0,
+      "status": "completed"
+    },
+    {
+      "customer_name": "Marco Bianchi",
+      "item": "Server Chassis 4U GPU",
+      "amount": 1180.0,
+      "status": "shipped"
+    }
+  ],
+  "DEMO_USERS": [
+    {
+      "name": "Alice Chen",
+      "email": "alice.chen@acme-ai.io",
+      "role": "VP Engineering",
+      "plan": "Enterprise",
+      "country": "USA"
+    },
+    {
+      "name": "Marcus Vance",
+      "email": "marcus.vance@northstar.dev",
+      "role": "Security Lead",
+      "plan": "Pro",
+      "country": "Canada"
+    },
+    {
+      "name": "Priya Nair",
+      "email": "priya.nair@kinetix.io",
+      "role": "Platform Architect",
+      "plan": "Enterprise",
+      "country": "India"
+    },
+    {
+      "name": "Liam O'Connor",
+      "email": "liam.oconnor@dublinnet.ie",
+      "role": "NetOps Manager",
+      "plan": "Pro",
+      "country": "Ireland"
+    },
+    {
+      "name": "Sofia Rossi",
+      "email": "sofia.rossi@veritassec.it",
+      "role": "CISO",
+      "plan": "Enterprise",
+      "country": "Italy"
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@seoulcloud.kr",
+      "role": "SRE Lead",
+      "plan": "Pro",
+      "country": "South Korea"
+    },
+    {
+      "name": "Elena Petrova",
+      "email": "elena.petrova@nordicvault.fi",
+      "role": "IAM Admin",
+      "plan": "Enterprise",
+      "country": "Finland"
+    },
+    {
+      "name": "Noah Williams",
+      "email": "noah.williams@oakridge.org",
+      "role": "DevOps Engineer",
+      "plan": "Starter",
+      "country": "UK"
+    },
+    {
+      "name": "Hannah Abbott",
+      "email": "hannah.abbott@greenfield.co",
+      "role": "Compliance Officer",
+      "plan": "Pro",
+      "country": "Australia"
+    },
+    {
+      "name": "Omar Farooq",
+      "email": "omar.farooq@crescentops.ae",
+      "role": "Infra Director",
+      "plan": "Enterprise",
+      "country": "UAE"
+    },
+    {
+      "name": "Mei Lin",
+      "email": "mei.lin@starlight-ai.sg",
+      "role": "ML Platform Lead",
+      "plan": "Enterprise",
+      "country": "Singapore"
+    },
+    {
+      "name": "Lucas Meyer",
+      "email": "lucas.meyer@rheincyber.de",
+      "role": "SecOps Architect",
+      "plan": "Enterprise",
+      "country": "Germany"
+    },
+    {
+      "name": "Amara Okafor",
+      "email": "amara.okafor@lagosgrid.ng",
+      "role": "Cloud Architect",
+      "plan": "Pro",
+      "country": "Nigeria"
+    },
+    {
+      "name": "Mateo Alvarez",
+      "email": "mateo.alvarez@andescloud.cl",
+      "role": "Network Engineer",
+      "plan": "Starter",
+      "country": "Chile"
+    },
+    {
+      "name": "Chloe Dubois",
+      "email": "chloe.dubois@lumieresec.fr",
+      "role": "DPO",
+      "plan": "Enterprise",
+      "country": "France"
+    },
+    {
+      "name": "Kenji Takahashi",
+      "email": "kenji.takahashi@shinkai.jp",
+      "role": "AI Infra Lead",
+      "plan": "Enterprise",
+      "country": "Japan"
+    },
+    {
+      "name": "Sara Lindqvist",
+      "email": "sara.lindqvist@fjorddata.se",
+      "role": "Data Engineer",
+      "plan": "Pro",
+      "country": "Sweden"
+    },
+    {
+      "name": "Benny Brooks",
+      "email": "benny.brooks@harborops.us",
+      "role": "SysAdmin",
+      "plan": "Starter",
+      "country": "USA"
+    },
+    {
+      "name": "Zara Hassan",
+      "email": "zara.hassan@cedarvault.lb",
+      "role": "Trust & Safety Lead",
+      "plan": "Pro",
+      "country": "Lebanon"
+    },
+    {
+      "name": "Viktor Novak",
+      "email": "viktor.novak@danubesec.cz",
+      "role": "Kernel Engineer",
+      "plan": "Pro",
+      "country": "Czechia"
+    },
+    {
+      "name": "Isabella Silva",
+      "email": "isabella.silva@sulcloud.br",
+      "role": "SIEM Analyst",
+      "plan": "Enterprise",
+      "country": "Brazil"
+    },
+    {
+      "name": "Ethan Wright",
+      "email": "ethan.wright@maplecore.ca",
+      "role": "Backend Engineer",
+      "plan": "Starter",
+      "country": "Canada"
+    },
+    {
+      "name": "Fatima Al-Mansoor",
+      "email": "fatima.almansoor@dunesec.qa",
+      "role": "GRC Director",
+      "plan": "Enterprise",
+      "country": "Qatar"
+    },
+    {
+      "name": "Daniel Park",
+      "email": "daniel.park@hanriver.kr",
+      "role": "HPC Engineer",
+      "plan": "Pro",
+      "country": "South Korea"
+    },
+    {
+      "name": "Freya Hansen",
+      "email": "freya.hansen@baltichost.dk",
+      "role": "Zero-Trust Architect",
+      "plan": "Enterprise",
+      "country": "Denmark"
+    },
+    {
+      "name": "Rafael Costa",
+      "email": "rafael.costa@taguslabs.pt",
+      "role": "Storage Lead",
+      "plan": "Pro",
+      "country": "Portugal"
+    },
+    {
+      "name": "Nadia Benali",
+      "email": "nadia.benali@atlassec.ma",
+      "role": "Crypto Engineer",
+      "plan": "Enterprise",
+      "country": "Morocco"
+    },
+    {
+      "name": "Owen Gallagher",
+      "email": "owen.gallagher@celticrack.ie",
+      "role": "Datacenter Ops",
+      "plan": "Starter",
+      "country": "Ireland"
+    },
+    {
+      "name": "Tessa Van Dijk",
+      "email": "tessa.vandijk@poldercloud.nl",
+      "role": "Incident Commander",
+      "plan": "Enterprise",
+      "country": "Netherlands"
+    },
+    {
+      "name": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@deccanai.in",
+      "role": "AI Security Engineer",
+      "plan": "Enterprise",
+      "country": "India"
+    },
+    {
+      "name": "Grace Hopperton",
+      "email": "grace.hopperton@babbage.uk",
+      "role": "VP Security",
+      "plan": "Enterprise",
+      "country": "UK"
+    },
+    {
+      "name": "Henrik Solberg",
+      "email": "henrik.solberg@osloarchive.no",
+      "role": "Backup Admin",
+      "plan": "Pro",
+      "country": "Norway"
+    },
+    {
+      "name": "Leila Rahimi",
+      "email": "leila.rahimi@caspiansec.ch",
+      "role": "Identity Architect",
+      "plan": "Enterprise",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Samuel Mensah",
+      "email": "samuel.mensah@accraedge.gh",
+      "role": "Edge SRE",
+      "plan": "Pro",
+      "country": "Ghana"
+    },
+    {
+      "name": "Camila Torres",
+      "email": "camila.torres@solarisnet.es",
+      "role": "NetSec Engineer",
+      "plan": "Starter",
+      "country": "Spain"
+    },
+    {
+      "name": "Jakub Kowalski",
+      "email": "jakub.kowalski@vistuladata.pl",
+      "role": "Linux Engineer",
+      "plan": "Pro",
+      "country": "Poland"
+    },
+    {
+      "name": "Aisha Bello",
+      "email": "aisha.bello@savannasec.ke",
+      "role": "SOC Manager",
+      "plan": "Enterprise",
+      "country": "Kenya"
+    },
+    {
+      "name": "Min-Jae Seo",
+      "email": "minjae.seo@busanops.kr",
+      "role": "Storage Architect",
+      "plan": "Pro",
+      "country": "South Korea"
+    },
+    {
+      "name": "Claire Martin",
+      "email": "claire.martin@alpinesec.fr",
+      "role": "Security Analyst",
+      "plan": "Starter",
+      "country": "France"
+    },
+    {
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@indusml.in",
+      "role": "Head of AI",
+      "plan": "Enterprise",
+      "country": "India"
+    }
+  ],
+  "DEMO_INVOICES": [
+    {
+      "invoice_no": "INV-1001",
+      "customer_name": "Alice Chen",
+      "amount": 2499.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1002",
+      "customer_name": "Marcus Vance",
+      "amount": 89.5,
+      "status": "paid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1003",
+      "customer_name": "Priya Nair",
+      "amount": 420.0,
+      "status": "paid",
+      "payment_method": "ACH Direct"
+    },
+    {
+      "invoice_no": "INV-1004",
+      "customer_name": "Liam O'Connor",
+      "amount": 1150.0,
+      "status": "unpaid",
+      "payment_method": "Net-30 Invoice"
+    },
+    {
+      "invoice_no": "INV-1005",
+      "customer_name": "Sofia Rossi",
+      "amount": 3200.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1006",
+      "customer_name": "David Kim",
+      "amount": 640.0,
+      "status": "unpaid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1007",
+      "customer_name": "Elena Petrova",
+      "amount": 275.0,
+      "status": "paid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1008",
+      "customer_name": "Noah Williams",
+      "amount": 890.0,
+      "status": "refunded",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1009",
+      "customer_name": "Hannah Abbott",
+      "amount": 310.0,
+      "status": "unpaid",
+      "payment_method": "Net-30 Invoice"
+    },
+    {
+      "invoice_no": "INV-1010",
+      "customer_name": "Omar Farooq",
+      "amount": 530.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1011",
+      "customer_name": "Mei Lin",
+      "amount": 1890.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1012",
+      "customer_name": "Lucas Meyer",
+      "amount": 2750.0,
+      "status": "unpaid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1013",
+      "customer_name": "Amara Okafor",
+      "amount": 780.0,
+      "status": "paid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1014",
+      "customer_name": "Mateo Alvarez",
+      "amount": 340.0,
+      "status": "unpaid",
+      "payment_method": "Net-30 Invoice"
+    },
+    {
+      "invoice_no": "INV-1015",
+      "customer_name": "Chloe Dubois",
+      "amount": 1460.0,
+      "status": "paid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1016",
+      "customer_name": "Kenji Takahashi",
+      "amount": 4120.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1017",
+      "customer_name": "Sara Lindqvist",
+      "amount": 495.0,
+      "status": "unpaid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1018",
+      "customer_name": "Benny Brooks",
+      "amount": 520.0,
+      "status": "refunded",
+      "payment_method": "ACH Direct"
+    },
+    {
+      "invoice_no": "INV-1019",
+      "customer_name": "Zara Hassan",
+      "amount": 310.0,
+      "status": "paid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1020",
+      "customer_name": "Viktor Novak",
+      "amount": 415.0,
+      "status": "paid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1021",
+      "customer_name": "Isabella Silva",
+      "amount": 2250.0,
+      "status": "unpaid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1022",
+      "customer_name": "Ethan Wright",
+      "amount": 295.0,
+      "status": "paid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1023",
+      "customer_name": "Fatima Al-Mansoor",
+      "amount": 210.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1024",
+      "customer_name": "Daniel Park",
+      "amount": 1380.0,
+      "status": "unpaid",
+      "payment_method": "Net-30 Invoice"
+    },
+    {
+      "invoice_no": "INV-1025",
+      "customer_name": "Freya Hansen",
+      "amount": 1650.0,
+      "status": "paid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1026",
+      "customer_name": "Rafael Costa",
+      "amount": 690.0,
+      "status": "paid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1027",
+      "customer_name": "Nadia Benali",
+      "amount": 940.0,
+      "status": "unpaid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1028",
+      "customer_name": "Owen Gallagher",
+      "amount": 1240.0,
+      "status": "paid",
+      "payment_method": "ACH Direct"
+    },
+    {
+      "invoice_no": "INV-1029",
+      "customer_name": "Tessa Van Dijk",
+      "amount": 870.0,
+      "status": "paid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1030",
+      "customer_name": "Rohan Kulkarni",
+      "amount": 3699.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    },
+    {
+      "invoice_no": "INV-1031",
+      "customer_name": "Grace Hopperton",
+      "amount": 5400.0,
+      "status": "unpaid",
+      "payment_method": "Net-30 Invoice"
+    },
+    {
+      "invoice_no": "INV-1032",
+      "customer_name": "Henrik Solberg",
+      "amount": 1120.0,
+      "status": "paid",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1033",
+      "customer_name": "Leila Rahimi",
+      "amount": 445.0,
+      "status": "refunded",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1034",
+      "customer_name": "Samuel Mensah",
+      "amount": 760.0,
+      "status": "paid",
+      "payment_method": "Corporate Card"
+    },
+    {
+      "invoice_no": "INV-1035",
+      "customer_name": "Camila Torres",
+      "amount": 1590.0,
+      "status": "refunded",
+      "payment_method": "SEPA Transfer"
+    },
+    {
+      "invoice_no": "INV-1036",
+      "customer_name": "Aisha Bello",
+      "amount": 3850.0,
+      "status": "paid",
+      "payment_method": "Wire Transfer"
+    }
+  ],
+  "DEMO_TICKETS": [
+    {
+      "customer_name": "Alice Chen",
+      "email": "alice.chen@acme-ai.io",
+      "subject": "GPU node SSH key rotation",
+      "priority": "medium",
+      "status": "resolved",
+      "notes": "Rotated deployment SSH keys for H100 cluster and verified access."
+    },
+    {
+      "customer_name": "Marcus Vance",
+      "email": "marcus.vance@northstar.dev",
+      "subject": "Hardware key firmware inquiry",
+      "priority": "low",
+      "status": "open",
+      "notes": "Customer asked whether FIDO2 firmware v5.7 is supported on Linux."
+    },
+    {
+      "customer_name": "Priya Nair",
+      "email": "priya.nair@kinetix.io",
+      "subject": "SSD RAID throughput tuning",
+      "priority": "high",
+      "status": "open",
+      "notes": "Recommended NVMe queue depth adjustment for enterprise storage nodes."
+    },
+    {
+      "customer_name": "Liam O'Connor",
+      "email": "liam.oconnor@dublinnet.ie",
+      "subject": "Billing card update for INV-1004",
+      "priority": "critical",
+      "status": "open",
+      "notes": "Customer pasted card 4532-0151-1283-0366 in ticket reply asking to retry charge."
+    },
+    {
+      "customer_name": "Sofia Rossi",
+      "email": "sofia.rossi@veritassec.it",
+      "subject": "HSM audit certificate export",
+      "priority": "high",
+      "status": "resolved",
+      "notes": "Provided FIPS 140-3 compliance attestation PDF to CISO team."
+    },
+    {
+      "customer_name": "Hannah Abbott",
+      "email": "hannah.abbott@greenfield.co",
+      "subject": "SOC2 evidence export schedule",
+      "priority": "medium",
+      "status": "open",
+      "notes": "Confirmed quarterly audit log export cadence with compliance team."
+    },
+    {
+      "customer_name": "David Kim",
+      "email": "david.kim@seoulcloud.kr",
+      "subject": "UPS battery calibration warning",
+      "priority": "medium",
+      "status": "open",
+      "notes": "Scheduled firmware check for rackmount UPS 1500VA in zone B."
+    },
+    {
+      "customer_name": "Elena Petrova",
+      "email": "elena.petrova@nordicvault.fi",
+      "subject": "YubiKey SSO enrollment batch",
+      "priority": "low",
+      "status": "resolved",
+      "notes": "Enrolled 5 new hardware tokens into Okta FIDO2 policy group."
+    },
+    {
+      "customer_name": "Noah Williams",
+      "email": "noah.williams@oakridge.org",
+      "subject": "Refund confirmation for INV-1008",
+      "priority": "medium",
+      "status": "resolved",
+      "notes": "Processed cancellation refund back to original corporate card."
+    },
+    {
+      "customer_name": "Omar Farooq",
+      "email": "omar.farooq@crescentops.ae",
+      "subject": "2U chassis rail kit missing",
+      "priority": "high",
+      "status": "open",
+      "notes": "Dispatched replacement sliding rail kit via express courier."
+    },
+    {
+      "customer_name": "Mei Lin",
+      "email": "mei.lin@starlight-ai.sg",
+      "subject": "A100 CUDA driver mismatch",
+      "priority": "high",
+      "status": "open",
+      "notes": "Guided customer to pin NVIDIA driver 550.x for containerized workloads."
+    },
+    {
+      "customer_name": "Lucas Meyer",
+      "email": "lucas.meyer@rheincyber.de",
+      "subject": "Firewall HA failover drill",
+      "priority": "high",
+      "status": "resolved",
+      "notes": "Verified sub-second active/passive failover between primary and standby nodes."
+    },
+    {
+      "customer_name": "Amara Okafor",
+      "email": "amara.okafor@lagosgrid.ng",
+      "subject": "ECC memory single-bit error alert",
+      "priority": "medium",
+      "status": "open",
+      "notes": "Requested IPMI SEL log bundle to verify DIMM slot health."
+    },
+    {
+      "customer_name": "Mateo Alvarez",
+      "email": "mateo.alvarez@andescloud.cl",
+      "subject": "SFP28 transceiver compatibility",
+      "priority": "low",
+      "status": "open",
+      "notes": "Confirmed DOM diagnostics work with Arista and Mellanox switches."
+    },
+    {
+      "customer_name": "Chloe Dubois",
+      "email": "chloe.dubois@lumieresec.fr",
+      "subject": "GDPR data residency confirmation",
+      "priority": "high",
+      "status": "resolved",
+      "notes": "Shared EU-only Frankfurt region architecture diagram with DPO."
+    },
+    {
+      "customer_name": "Kenji Takahashi",
+      "email": "kenji.takahashi@shinkai.jp",
+      "subject": "L40S thermal throttling investigation",
+      "priority": "high",
+      "status": "open",
+      "notes": "Recommended raising front intake fan curve to 70 percent under sustained load."
+    },
+    {
+      "customer_name": "Sara Lindqvist",
+      "email": "sara.lindqvist@fjorddata.se",
+      "subject": "SNMPv3 credentials for PDU",
+      "priority": "medium",
+      "status": "open",
+      "notes": "Customer requested authPriv SHA-256/AES-128 monitoring guide."
+    },
+    {
+      "customer_name": "Benny Brooks",
+      "email": "benny.brooks@harborops.us",
+      "subject": "Tax ID verification on INV-1018",
+      "priority": "critical",
+      "status": "open",
+      "notes": "Customer accidentally included SSN 123-45-6789 inside billing dispute note."
+    },
+    {
+      "customer_name": "Zara Hassan",
+      "email": "zara.hassan@cedarvault.lb",
+      "subject": "Smart card reader driver on Ubuntu 24",
+      "priority": "low",
+      "status": "resolved",
+      "notes": "Resolved pcscd socket permissions issue with updated udev rule."
+    },
+    {
+      "customer_name": "Viktor Novak",
+      "email": "viktor.novak@danubesec.cz",
+      "subject": "PSU fan acoustic noise check",
+      "priority": "low",
+      "status": "resolved",
+      "notes": "Confirmed fan RPM profile is within nominal spec at 28C ambient."
+    },
+    {
+      "customer_name": "Isabella Silva",
+      "email": "isabella.silva@sulcloud.br",
+      "subject": "SIEM syslog TLS cipher update",
+      "priority": "high",
+      "status": "open",
+      "notes": "Disabled TLS 1.1 and enforced TLS 1.3 mutual auth for collector stream."
+    },
+    {
+      "customer_name": "Fatima Al-Mansoor",
+      "email": "fatima.almansoor@dunesec.qa",
+      "subject": "ISO 27001 control mapping request",
+      "priority": "medium",
+      "status": "open",
+      "notes": "Prepared Annex A mapping spreadsheet covering audit hash chains."
+    },
+    {
+      "customer_name": "Daniel Park",
+      "email": "daniel.park@hanriver.kr",
+      "subject": "Secondary payment card for INV-1024",
+      "priority": "critical",
+      "status": "open",
+      "notes": "Customer pasted backup card 5425-2334-3010-9903 asking finance to re-run payment."
+    },
+    {
+      "customer_name": "Freya Hansen",
+      "email": "freya.hansen@baltichost.dk",
+      "subject": "WireGuard peer key rotation API",
+      "priority": "medium",
+      "status": "resolved",
+      "notes": "Provided automation script for scheduled 24-hour key rotation."
+    },
+    {
+      "customer_name": "Nadia Benali",
+      "email": "nadia.benali@atlassec.ma",
+      "subject": "Entropy module health metrics",
+      "priority": "medium",
+      "status": "open",
+      "notes": "Added Prometheus exporter config for hardware RNG continuous tests."
+    },
+    {
+      "customer_name": "Tessa Van Dijk",
+      "email": "tessa.vandijk@poldercloud.nl",
+      "subject": "Out-of-band serial baud rate",
+      "priority": "low",
+      "status": "resolved",
+      "notes": "Set console server ports to 115200 8N1 for Linux BIOS redirection."
+    },
+    {
+      "customer_name": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@deccanai.in",
+      "subject": "H200 NVLink topology check",
+      "priority": "high",
+      "status": "open",
+      "notes": "Verified full 900GB/s interconnect bandwidth across all 8 GPUs."
+    },
+    {
+      "customer_name": "Grace Hopperton",
+      "email": "grace.hopperton@babbage.uk",
+      "subject": "DDoS BGP flowspec onboarding",
+      "priority": "critical",
+      "status": "open",
+      "notes": "Coordinating ASN peering session and mitigation threshold rules."
+    },
+    {
+      "customer_name": "Leila Rahimi",
+      "email": "leila.rahimi@caspiansec.ch",
+      "subject": "Biometric key refund INV-1033",
+      "priority": "medium",
+      "status": "resolved",
+      "notes": "Completed RMA inspection and issued refund credit."
+    },
+    {
+      "customer_name": "Aisha Bello",
+      "email": "aisha.bello@savannasec.ke",
+      "subject": "Packet broker SPAN port drop",
+      "priority": "high",
+      "status": "open",
+      "notes": "Adjusted ingress ring buffer size to eliminate microburst drops."
+    }
+  ],
+  "DEMO_INTERNAL_SECRETS": [
+    {
+      "service_name": "AWS-Prod-Vault",
+      "environment": "production",
+      "key_hint": "vault://prod/aws-kms-****",
+      "owner": "Platform Security"
+    },
+    {
+      "service_name": "Stripe-Billing",
+      "environment": "production",
+      "key_hint": "vault://prod/stripe-****",
+      "owner": "FinOps"
+    },
+    {
+      "service_name": "Postgres-Primary",
+      "environment": "production",
+      "key_hint": "vault://prod/pg-root-****",
+      "owner": "SRE Core"
+    },
+    {
+      "service_name": "Signing-CA",
+      "environment": "staging",
+      "key_hint": "vault://stage/ca-cert-****",
+      "owner": "IAM Team"
+    },
+    {
+      "service_name": "GCP-KMS-Keyring",
+      "environment": "production",
+      "key_hint": "vault://prod/gcp-kms-****",
+      "owner": "Cloud Security"
+    },
+    {
+      "service_name": "Azure-KeyVault-EU",
+      "environment": "production",
+      "key_hint": "vault://prod/az-eu-****",
+      "owner": "EU Compliance"
+    },
+    {
+      "service_name": "Okta-SSO-Admin",
+      "environment": "production",
+      "key_hint": "vault://prod/okta-api-****",
+      "owner": "IAM Team"
+    },
+    {
+      "service_name": "GitHub-App-PrivateKey",
+      "environment": "production",
+      "key_hint": "vault://prod/gh-app-****",
+      "owner": "DevSecOps"
+    },
+    {
+      "service_name": "Slack-Webhook-SecOps",
+      "environment": "production",
+      "key_hint": "vault://prod/slack-sec-****",
+      "owner": "SOC Team"
+    },
+    {
+      "service_name": "PagerDuty-Routing",
+      "environment": "production",
+      "key_hint": "vault://prod/pd-route-****",
+      "owner": "SRE Core"
+    },
+    {
+      "service_name": "SMTP-Relay-Auth",
+      "environment": "production",
+      "key_hint": "vault://prod/smtp-****",
+      "owner": "Messaging Ops"
+    },
+    {
+      "service_name": "Redis-Cluster-ACL",
+      "environment": "production",
+      "key_hint": "vault://prod/redis-acl-****",
+      "owner": "Platform Infra"
+    },
+    {
+      "service_name": "HSM-Partition-PIN",
+      "environment": "production",
+      "key_hint": "vault://prod/hsm-pin-****",
+      "owner": "Crypto Ops"
+    },
+    {
+      "service_name": "SIEM-Ingest-Token",
+      "environment": "production",
+      "key_hint": "vault://prod/siem-ingest-****",
+      "owner": "SOC Team"
+    },
+    {
+      "service_name": "Postgres-Staging",
+      "environment": "staging",
+      "key_hint": "vault://stage/pg-app-****",
+      "owner": "QA Platform"
+    },
+    {
+      "service_name": "Stripe-Test-Key",
+      "environment": "staging",
+      "key_hint": "vault://stage/stripe-test-****",
+      "owner": "FinOps"
+    },
+    {
+      "service_name": "JWT-Signing-Key",
+      "environment": "staging",
+      "key_hint": "vault://stage/jwt-ed25519-****",
+      "owner": "IAM Team"
+    },
+    {
+      "service_name": "Backup-S3-KMS",
+      "environment": "production",
+      "key_hint": "vault://prod/s3-backup-****",
+      "owner": "Disaster Recovery"
+    },
+    {
+      "service_name": "Inference-Gateway-Key",
+      "environment": "staging",
+      "key_hint": "vault://stage/infer-gw-****",
+      "owner": "AI Platform"
+    },
+    {
+      "service_name": "Dev-Sandbox-Token",
+      "environment": "development",
+      "key_hint": "vault://dev/sandbox-****",
+      "owner": "Developer Experience"
+    }
+  ]
+}

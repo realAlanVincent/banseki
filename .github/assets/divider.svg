@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 8" width="1040" height="8" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8c0df" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#b9b0dc" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#d9c6c9" stop-opacity="0.68"/>
+      <stop offset="76%" stop-color="#e3c9ab" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#e3c9ab" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="3" width="1040" height="2" rx="1" fill="url(#divLine)"/>
+  <rect x="-240" y="2.5" width="240" height="3" rx="1.5" fill="url(#divSheen)">
+    <animate attributeName="x" values="-240;1040" dur="6s" calcMode="spline" keySplines="0.42 0 0.58 1" repeatCount="indefinite"/>
+  </rect>
+</svg>
